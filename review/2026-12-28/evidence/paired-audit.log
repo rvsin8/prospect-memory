@@ -1,0 +1,6 @@
+All four unmodified source files match their upstream Git blob IDs.
+Cap 64, width 1: 21 exact ties, 60 group wins, 0 beam wins.
+Cap 256, width 1: 75 exact ties, 6 group wins, 0 beam wins.
+Cap 1,024, width 4: 81 exact ties, 0 group wins, 0 beam wins.
+The interactive report matches all 243 pairings and three summaries.
+All 243 paired scores and counts match the saved run. Timing is excluded.

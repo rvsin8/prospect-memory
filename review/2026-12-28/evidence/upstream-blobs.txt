@@ -1,0 +1,4 @@
+bc2c82c6b2e3f8351fab4048a345e879967cc4b1  search-audit/fixture.json
+aa3bbb6bbe93a3f3594cf759911578be4cc1e770  search-audit/protocol.json
+89e6d933f3a58c65934fa94c4e060abed5a1ae5a  search-audit/compare.py
+e619c9193d78803d2bc577ee48630ef4aa1756ff  search-audit/verify.py

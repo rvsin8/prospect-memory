@@ -2,6 +2,12 @@
 
 When an agent is working with stale facts, which facts are worth checking together? This development audit compares a search over known fact groups with a tuned nonadaptive beam. Both use the same dependency map and exact scoring rule.
 
+## December 28 replay
+
+At the 1,024-set limit, both methods earned the same reward in all 81 synthetic cases. Group search evaluated 9.30 sets on average and the tuned beam evaluated 458.26. These counts measure search work. The comparison is archived.
+
+[Read the results and reproduce the example](review/2026-12-28/) · [View the figure](review/2026-12-28/ties.svg) · [Inspect the 243 paired results](review/2026-12-28/evidence/paired-results.csv)
+
 ## Run it
 
 Python 3.10 or newer. No packages, credentials, or network required.
@@ -14,4 +20,4 @@ python -B compare.py
 
 The verifier checks 224 exact scores and three small macro-optimality cases against direct enumeration. The comparison writes `results.json` locally. The synthetic check split has 27 maps with three variants each. At the largest search budget the beam matched the group method on all 81 variants. This is not a claim about adaptive search, real users, or a sealed evaluation.
 
-The repository contains the development code and artificial fixtures, not sealed data, logs, or the manuscript.
+The repository includes development code, artificial fixtures and the replay logs. Sealed data, participant records and the manuscript are outside its scope.
