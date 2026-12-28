@@ -1,0 +1,8 @@
+Map 4-low-3  |  two decoys (indices 1 and 5)
+   Cap   Method    Score          Value     Subsets   First best fact set
+    64   group    1669/405     4.120988         9     [14, 17, 19, 40]
+    64   beam         10/3     3.333333        64     []
+   256   group    1669/405     4.120988         9     [14, 17, 19, 40]
+   256   beam     1669/405     4.120988       121     [0, 43, 53, 62]
+ 1,024   group    1669/405     4.120988         9     [14, 17, 19, 40]
+ 1,024   beam     1669/405     4.120988       389     [14, 17, 19, 40]
