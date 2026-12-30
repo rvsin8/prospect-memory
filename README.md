@@ -19,10 +19,13 @@ At the 1,024-set limit, both methods earned the same reward in all 81 synthetic 
 Python 3.10 or newer. No packages, credentials, or network required.
 
 ```sh
-cd search-audit
-python -B verify.py
-python -B compare.py
+# From the repository root; checks only, no training or generated outputs.
+python -B -m unittest discover -s adaptive-audit -p 'test*.py' -v
+python -B search-audit/verify.py
+python -B adaptive-audit/verify.py adaptive-audit/evidence
 ```
+
+These checks cover the eight acquisition-policy unit tests, exact scores and small macro-optimality decisions, and the saved 24-map/12,000-policy-episode evidence. To regenerate the fixed comparison in a disposable checkout, run `python -B search-audit/compare.py`. The full frozen adaptive reproduction is `sh adaptive-audit/reproduce.sh`.
 
 The verifier checks 224 exact scores and three small macro-optimality cases against direct enumeration. The comparison writes `results.json` locally. The synthetic check split has 27 maps with three variants each. At the largest search budget the beam matched the group method on all 81 variants. This is not a claim about adaptive search, real users, or a sealed evaluation.
 
