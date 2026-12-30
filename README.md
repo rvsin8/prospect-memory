@@ -2,6 +2,12 @@
 
 When an agent is working with stale facts, which facts are worth checking together? This development audit compares a search over known fact groups with a tuned nonadaptive beam. Both use the same dependency map and exact scoring rule.
 
+## Sequential acquisition study
+
+A separate frozen synthetic holdout tests actual reply-dependent checks with cost, failures, abstention and matched baselines. Across 24 maps and 2,400 paired worlds, the adaptive exact planner earned .68370 mean net utility versus .65125 for optimal fixed acquisition (paired difference .03245; 95% map-cluster bootstrap [.01922, .04807]). This meets the prespecified scoped synthetic gate, not a real-user or scaling claim.
+
+[Study, independent verifier and reproduction instructions](adaptive-audit/) · [Raw records](adaptive-audit/evidence/episodes.csv) · [Summary](adaptive-audit/evidence/summary.json)
+
 ## December 28 replay
 
 At the 1,024-set limit, both methods earned the same reward in all 81 synthetic cases. Group search evaluated 9.30 sets on average and the tuned beam evaluated 458.26. These counts measure search work. The comparison is archived.

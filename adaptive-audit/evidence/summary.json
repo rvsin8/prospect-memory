@@ -1,0 +1,89 @@
+{
+  "maps": 24,
+  "episodes": 2400,
+  "metrics": {
+    "adaptive": {
+      "net": 0.6837,
+      "cost": 0.08046666666666667,
+      "checks": 1.2375,
+      "success": 0.8183333333333334,
+      "failure": 0.05416666666666667,
+      "abstain": 0.1275,
+      "failed_queries": 468,
+      "exact_net": 0.6740765652018229
+    },
+    "fixed-optimal": {
+      "net": 0.65125,
+      "cost": 0.07333333333333333,
+      "checks": 1.125,
+      "success": 0.7891666666666667,
+      "failure": 0.06458333333333334,
+      "abstain": 0.14625,
+      "failed_queries": 396,
+      "exact_net": 0.6488537963867188
+    },
+    "fixed-random": {
+      "net": 0.5455333333333333,
+      "cost": 0.07863333333333333,
+      "checks": 1.125,
+      "success": 0.7666666666666667,
+      "failure": 0.1425,
+      "abstain": 0.09083333333333334,
+      "failed_queries": 435,
+      "exact_net": 0.5328382864876302
+    },
+    "no-check": {
+      "net": 0.5,
+      "cost": 0.0,
+      "checks": 0,
+      "success": 0.7083333333333334,
+      "failure": 0.20833333333333334,
+      "abstain": 0.08333333333333333,
+      "failed_queries": 0,
+      "exact_net": 0.49875
+    },
+    "clairvoyant": {
+      "net": 0.84375,
+      "cost": 0.0,
+      "checks": 0,
+      "success": 0.84375,
+      "failure": 0.0,
+      "abstain": 0.15625,
+      "failed_queries": 0,
+      "exact_net": 0.8395943359375
+    }
+  },
+  "paired_difference": 0.03245,
+  "exact_difference": 0.025222768815104102,
+  "cluster_bootstrap_95": [
+    0.019216666666666667,
+    0.04806666666666667
+  ],
+  "map_differences": [
+    0.0,
+    0.146,
+    0.0048,
+    0.0708,
+    0.014,
+    0.0116,
+    0.062,
+    -0.0016,
+    0.0784,
+    0.0288,
+    0.0,
+    0.0312,
+    0.0144,
+    0.0476,
+    0.0152,
+    0.0416,
+    0.0596,
+    0.0,
+    0.0432,
+    0.0608,
+    0.0,
+    0.0,
+    -0.0088,
+    0.0592
+  ],
+  "decision": "scoped synthetic improvement"
+}
