@@ -1,0 +1,2 @@
+# Preserve archived CSV RFC-style CRLF bytes across checkouts.
+adaptive-audit/evidence/episodes.csv -text whitespace=cr-at-eol

@@ -1,0 +1,278 @@
+{
+  "status": "post-hoc mechanism sensitivity, not frozen primary",
+  "adaptive": 0.6740765652018229,
+  "fixed_order_optional_stop": 0.6737717755533854,
+  "forced_fixed_set": 0.6488537963867187,
+  "increment_beyond_adaptive_stop": 0.0003047896484375,
+  "stop_recovered": 0.024917979166666666,
+  "maps_positive_identity_increment": 4,
+  "maps": [
+    {
+      "seed": 1001,
+      "fixed_order": [],
+      "optional_stop_value": "4/5",
+      "adaptive_value": "4/5",
+      "forced_set_value": "4/5",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1002,
+      "fixed_order": [
+        4,
+        0,
+        2
+      ],
+      "optional_stop_value": "3448857/8000000",
+      "adaptive_value": "3448857/8000000",
+      "forced_set_value": "3/8",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1003,
+      "fixed_order": [
+        3,
+        4,
+        2
+      ],
+      "optional_stop_value": "1632219/2000000",
+      "adaptive_value": "1632219/2000000",
+      "forced_set_value": "161/200",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1004,
+      "fixed_order": [
+        3,
+        2,
+        0
+      ],
+      "optional_stop_value": "8379/32000",
+      "adaptive_value": "42343/160000",
+      "forced_set_value": "31999/160000",
+      "identity_increment": "7/2500"
+    },
+    {
+      "seed": 1005,
+      "fixed_order": [
+        3,
+        4,
+        1
+      ],
+      "optional_stop_value": "69819/80000",
+      "adaptive_value": "69819/80000",
+      "forced_set_value": "43/50",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1006,
+      "fixed_order": [
+        2,
+        0,
+        1
+      ],
+      "optional_stop_value": "2064823/3200000",
+      "adaptive_value": "2064823/3200000",
+      "forced_set_value": "127/200",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1007,
+      "fixed_order": [
+        0,
+        4,
+        3
+      ],
+      "optional_stop_value": "7481697/16000000",
+      "adaptive_value": "7481697/16000000",
+      "forced_set_value": "177/400",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1008,
+      "fixed_order": [
+        4,
+        2,
+        3
+      ],
+      "optional_stop_value": "4342539/6400000",
+      "adaptive_value": "4342539/6400000",
+      "forced_set_value": "269/400",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1009,
+      "fixed_order": [
+        1,
+        2,
+        4
+      ],
+      "optional_stop_value": "42509/80000",
+      "adaptive_value": "42509/80000",
+      "forced_set_value": "379/800",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1010,
+      "fixed_order": [
+        4,
+        3
+      ],
+      "optional_stop_value": "95803/200000",
+      "adaptive_value": "95803/200000",
+      "forced_set_value": "89643/200000",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1011,
+      "fixed_order": [],
+      "optional_stop_value": "4/5",
+      "adaptive_value": "4/5",
+      "forced_set_value": "4/5",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1012,
+      "fixed_order": [
+        2,
+        0,
+        4
+      ],
+      "optional_stop_value": "61959/80000",
+      "adaptive_value": "61959/80000",
+      "forced_set_value": "71/100",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1013,
+      "fixed_order": [
+        3,
+        2,
+        1
+      ],
+      "optional_stop_value": "1623753/2000000",
+      "adaptive_value": "1623753/2000000",
+      "forced_set_value": "161/200",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1014,
+      "fixed_order": [
+        4,
+        2,
+        1
+      ],
+      "optional_stop_value": "289373/320000",
+      "adaptive_value": "36193589/40000000",
+      "forced_set_value": "8977/10000",
+      "identity_increment": "5491/10000000"
+    },
+    {
+      "seed": 1015,
+      "fixed_order": [
+        0,
+        1,
+        2
+      ],
+      "optional_stop_value": "350851/400000",
+      "adaptive_value": "350851/400000",
+      "forced_set_value": "4367/5000",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1016,
+      "fixed_order": [
+        2,
+        4
+      ],
+      "optional_stop_value": "13943/20000",
+      "adaptive_value": "13943/20000",
+      "forced_set_value": "269/400",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1017,
+      "fixed_order": [
+        3,
+        4,
+        0
+      ],
+      "optional_stop_value": "227699/320000",
+      "adaptive_value": "227699/320000",
+      "forced_set_value": "2109/3200",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1018,
+      "fixed_order": [],
+      "optional_stop_value": "4/5",
+      "adaptive_value": "4/5",
+      "forced_set_value": "4/5",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1019,
+      "fixed_order": [
+        0,
+        3
+      ],
+      "optional_stop_value": "14163/20000",
+      "adaptive_value": "14163/20000",
+      "forced_set_value": "2683/4000",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1020,
+      "fixed_order": [
+        0,
+        2,
+        4
+      ],
+      "optional_stop_value": "128042717/256000000",
+      "adaptive_value": "128042717/256000000",
+      "forced_set_value": "22300537/51200000",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1021,
+      "fixed_order": [],
+      "optional_stop_value": "4/5",
+      "adaptive_value": "4/5",
+      "forced_set_value": "4/5",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1022,
+      "fixed_order": [
+        1
+      ],
+      "optional_stop_value": "87/400",
+      "adaptive_value": "87/400",
+      "forced_set_value": "87/400",
+      "identity_increment": "0"
+    },
+    {
+      "seed": 1023,
+      "fixed_order": [
+        3,
+        4,
+        2
+      ],
+      "optional_stop_value": "1059453/1280000",
+      "adaptive_value": "105990129/128000000",
+      "forced_set_value": "12897/16000",
+      "identity_increment": "44829/128000000"
+    },
+    {
+      "seed": 1024,
+      "fixed_order": [
+        0,
+        2,
+        3
+      ],
+      "optional_stop_value": "121113/160000",
+      "adaptive_value": "243383/320000",
+      "forced_set_value": "713/1000",
+      "identity_increment": "1157/320000"
+    }
+  ]
+}
