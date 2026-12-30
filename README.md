@@ -4,7 +4,7 @@ When an agent is working with stale facts, which facts are worth checking togeth
 
 ## Sequential acquisition study
 
-A separate frozen synthetic holdout tests actual reply-dependent checks with cost, failures, abstention and matched baselines. Across 24 maps and 2,400 paired worlds, the adaptive exact planner earned .68370 mean net utility versus .65125 for optimal fixed acquisition (paired difference .03245; 95% map-cluster bootstrap [.01922, .04807]). This meets the prespecified scoped synthetic gate, not a real-user or scaling claim.
+A separate frozen synthetic holdout tests actual reply-dependent checks with cost, failures, abstention and matched baselines. Across 24 maps and 2,400 paired worlds, the adaptive exact planner earned .68370 mean net utility versus .65125 for optimal fixed acquisition (paired difference .03245; 95% map-cluster bootstrap [.01922, .04807]). This meets the prespecified scoped synthetic gate, not a real-user or scaling claim. A separate post-hoc reviewer control found almost all exact gain can be reproduced by adaptive stopping of a fixed query order; changing next-gate identity adds only .00030 utility.
 
 [Study, independent verifier and reproduction instructions](adaptive-audit/) · [Raw records](adaptive-audit/evidence/episodes.csv) · [Summary](adaptive-audit/evidence/summary.json)
 
