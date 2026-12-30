@@ -10,4 +10,6 @@ for file in episodes.csv maps.json summary.json SHA256SUMS; do
     cmp "$TEMP/$file" "adaptive-audit/evidence/$file"
 done
 python -B adaptive-audit/verify.py adaptive-audit/evidence
+python -B adaptive-audit/stopping_sensitivity.py "$TEMP/stopping-sensitivity.json"
+cmp "$TEMP/stopping-sensitivity.json" adaptive-audit/evidence/stopping-sensitivity.json
 printf '\nArchived bytes reproduced exactly.\n'
