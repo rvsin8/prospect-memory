@@ -25,8 +25,14 @@ python -B search-audit/verify.py
 python -B adaptive-audit/verify.py adaptive-audit/evidence
 ```
 
-These checks cover the eight acquisition-policy unit tests, exact scores and small macro-optimality decisions, and the saved 24-map/12,000-policy-episode evidence. To regenerate the fixed comparison in a disposable checkout, run `python -B search-audit/compare.py`. The full frozen adaptive reproduction is `sh adaptive-audit/reproduce.sh`.
+These checks cover the eight policy tests and four verification tests, exact scores and small macro-optimality decisions, and the saved 24-map/12,000-policy-episode evidence. To regenerate the fixed comparison in a disposable checkout, run `python -B search-audit/compare.py`. The full frozen adaptive reproduction is `sh adaptive-audit/reproduce.sh`.
 
 The verifier checks 224 exact scores and three small macro-optimality cases against direct enumeration. The comparison writes `results.json` locally. The synthetic check split has 27 maps with three variants each. At the largest search budget the beam matched the group method on all 81 variants. This is not a claim about adaptive search, real users, or a sealed evaluation.
 
 The repository includes development code, artificial fixtures and the replay logs. Sealed data, participant records and the manuscript are outside its scope.
+
+## What changes the result?
+
+An agent can save checks by stopping early, or it can change which fact it checks next. The [fixed-order control](adaptive-audit/evidence/stopping-sensitivity.json) separates those two decisions after the original experiment. It recovers about 98.8% of the **expected** gain through early stopping. The observed 0.03245 and the expected 0.02522 are different quantities. Only the latter is used in that decomposition.
+
+Run `sh adaptive-audit/reproduce.sh` for a clean temporary replay. The independent verifier rejects missing receipts, replays the choices, and reconstructs every summary field from the paired worlds and map expectations, including the 10,000 map resamples and the frozen decision. No holdout seed, cost or policy was changed.

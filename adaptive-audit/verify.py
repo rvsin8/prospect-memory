@@ -3,7 +3,7 @@ import csv
 from fractions import Fraction as F
 from functools import cache
 from itertools import combinations, product
-import hashlib
+from verify_summary import compare, reconstruct, verify_receipts
 import json
 from pathlib import Path
 import random
@@ -98,20 +98,15 @@ def verify_map(m, records):
 
 
 def main(folder):
-    for line in (folder/"SHA256SUMS").read_text().splitlines():
-        digest,name=line.split()
-        assert name in {"episodes.csv","maps.json","summary.json"}
-        assert hashlib.sha256((folder/name).read_bytes()).hexdigest()==digest
+    verify_receipts(folder)
     with (folder/"episodes.csv").open(newline="") as f: rows=list(csv.DictReader(f))
     maps=json.loads((folder/"maps.json").read_text())
     assert [m["seed"] for m in maps]==G["held_out_map_seeds"]
     total=sum(verify_map(m,[r for r in rows if int(r["map_seed"])==m["seed"]]) for m in maps)
     assert total==len(rows)
     summary=json.loads((folder/"summary.json").read_text())
-    for p in PROTOCOL["policies"]:
-        records=[r for r in rows if r["policy"]==p]
-        assert abs(float(mean(F(r["net"]) for r in records))-summary["metrics"][p]["net"])<1e-12
-        assert abs(float(mean(F(m["expected"][p]) for m in maps))-summary["metrics"][p]["exact_net"])<1e-12
+    compare(reconstruct(rows, maps, PROTOCOL["policies"]), summary)
+    print("Verified all policy metrics, paired map differences, bootstrap interval and decision.")
     print(f"Independent world enumeration: {len(maps)} maps, {total} policy episodes, expected utilities, actions, costs, failures and checks verified.")
 
 
